@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">StoreFlow</string>
+
+    <!-- Store list -->
+    <string name="stores_title">My Stores</string>
+    <string name="stores_empty_title">No stores assigned</string>
+    <string name="stores_empty_message">When a store is assigned to you, it will appear here.</string>
+    <string name="store_name_unknown">Unnamed store</string>
+    <string name="store_location_separator">%1$s, %2$s</string>
+    <string name="store_location_unknown">Address not available</string>
+    <plurals name="store_product_count">
+        <item quantity="one">%1$d product</item>
+        <item quantity="other">%1$d products</item>
+    </plurals>
+
+    <!-- Product list -->
+    <string name="product_list_title_fallback">Store</string>
+    <string name="store_not_found_title">Store not found</string>
+    <string name="store_not_found_message">This store may have been removed or is no longer assigned to you.</string>
+    <string name="products_empty_title">No products yet</string>
+    <string name="products_empty_message">Products assigned to this store will appear here.</string>
+    <string name="product_name_unknown">Unnamed product</string>
+
+    <!-- Product details -->
+    <string name="product_details_title_fallback">Product details</string>
+    <string name="product_not_found_title">Product not found</string>
+    <string name="product_not_found_message">This product is no longer available.</string>
+    <string name="product_image_placeholder">Image coming soon</string>
+    <string name="cd_product_image_placeholder">Product image placeholder</string>
+    <string name="product_sku_label">SKU</string>
+    <string name="product_sku_unknown">Not available</string>
+    <string name="product_price_label">Price</string>
+    <string name="product_status_label">Status</string>
+    <string name="product_description_label">Description</string>
+    <string name="product_description_missing">No description available for this product.</string>
+
+    <!-- Product statuses -->
+    <string name="product_status_active">Active</string>
+    <string name="product_status_inactive">Inactive</string>
+    <string name="product_status_out_of_stock">Out of stock</string>
+
+    <!-- Shared -->
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="action_go_back">Go back</string>
+    <string name="price_format_eur" translatable="false">€%1$s</string>
+</resources>

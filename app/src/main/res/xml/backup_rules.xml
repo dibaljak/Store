@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Backup rules for Android 11 (API 30) and lower.
+
+    StoreFlow keeps all MVP data in memory, so there is nothing to back up yet.
+    When local persistence (for example Room or DataStore) is added, declare
+    which files should be included or excluded here.
+-->
+<full-backup-content />
